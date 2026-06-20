@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Worth Score™ — WorthOwning Institute™</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 60 72'%3E%3Crect x='6' y='24' width='9' height='36'/%3E%3Cpolygon points='25,14 35,9 35,61 30,67 25,61'/%3E%3Crect x='45' y='24' width='9' height='36'/%3E%3C/svg%3E" />
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&family=Fraunces:ital,opsz,wght@0,9..144,500;1,9..144,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet" />
+<style>
+  :root{--char:#0b0b0c;--gold:#c9a44a;--muted:#9a958a;--line:rgba(255,255,255,.12);--sans:'Inter',sans-serif;--serif:'Cinzel',serif;--ed:'Fraunces',Georgia,serif}
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{background:var(--char);color:#e8e4da;font-family:var(--sans);line-height:1.7}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:900px;margin:0 auto;padding:0 32px}
+  nav{display:flex;align-items:center;justify-content:space-between;height:72px;border-bottom:1px solid var(--line)}
+  .brand{display:flex;align-items:center;gap:12px}
+  .womark{width:22px;height:27px;flex:none}
+  .brand .vl{width:1px;height:26px;background:rgba(255,255,255,.3)}
+  .bt b{font-family:var(--serif);font-weight:600;font-size:13px;letter-spacing:.12em;display:block;line-height:1.1}
+  .bt span{font-size:7px;letter-spacing:.26em;text-transform:uppercase;color:var(--muted)}
+  .menu{display:flex;gap:24px;font-size:11.5px;letter-spacing:.1em;text-transform:uppercase}
+  .menu a:hover{color:var(--gold)}
+  @media(max-width:760px){.menu{display:none}}
+  .lab{font-size:11px;letter-spacing:.28em;text-transform:uppercase;color:var(--gold);font-weight:600}
+  h1{font-family:var(--ed);font-weight:500;font-size:clamp(36px,5.5vw,60px);line-height:1.02;letter-spacing:-.02em;margin:18px 0 20px}
+  p{font-size:17px;color:#c8c3b8;font-weight:300;margin-bottom:18px;max-width:62ch}
+  .hero{padding:84px 0 30px}
+  .pillars{margin:36px 0}
+  .pill{display:grid;grid-template-columns:130px 1fr 70px;gap:20px;align-items:center;padding:20px 0;border-top:1px solid var(--line)}
+  .pill .name{font-family:var(--serif);font-size:14px;letter-spacing:.08em;text-transform:uppercase;color:#fff}
+  .pill .bar{height:6px;background:rgba(255,255,255,.1);border-radius:4px;overflow:hidden}
+  .pill .bar i{display:block;height:100%;background:var(--gold)}
+  .pill .pct{font-family:var(--ed);font-size:24px;color:var(--gold);text-align:right}
+  .pill .desc{font-size:13px;color:var(--muted);grid-column:2;margin-top:-8px}
+  .gates{background:#141310;border:1px solid var(--line);border-radius:10px;padding:30px;margin:40px 0}
+  .gates h3{font-family:var(--serif);font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);margin-bottom:14px}
+  .gates li{list-style:none;font-size:15px;color:#c8c3b8;padding:7px 0;font-weight:300}
+  footer{border-top:1px solid var(--line);padding:40px 0;color:var(--muted);font-size:13px;text-align:center;margin-top:40px}
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <a href="index.html" class="brand"><svg class="womark" viewBox="0 0 60 72"><rect x="6" y="24" width="9" height="36" fill="#f1efe9"/><polygon points="25,14 35,9 35,61 30,67 25,61" fill="#f1efe9"/><rect x="45" y="24" width="9" height="36" fill="#f1efe9"/></svg><span class="vl"></span><span class="bt"><b>WORTHOWNING</b><span>Institute™</span></span></a>
+      <div class="menu"><a href="index.html">The Test</a><a href="methodology.html">Methodology</a><a href="worth-score.html">Worth Score™</a><a href="about.html">About</a><a href="founder.html">Founder</a></div>
+    </nav>
+
+    <div class="hero">
+      <span class="lab">The Worth Score™</span>
+      <h1>A score that<br>means something.</h1>
+      <p>Every product is scored 0–100 across five weighted pillars. The weights are public and locked before any test — so the number can never be reverse-engineered to a favourite. Here's exactly where it comes from.</p>
+    </div>
+
+    <div class="pillars">
+      <div class="pill"><span class="name">Performance</span><span class="bar"><i style="width:30%"></i></span><span class="pct">30%</span><span class="desc">Thermal hot + cold retention — the core reason to buy.</span></div>
+      <div class="pill"><span class="name">Durability</span><span class="bar"><i style="width:25%"></i></span><span class="pct">25%</span><span class="desc">Drop survival, dishwasher life, materials &amp; safety — the "worth owning" thesis.</span></div>
+      <div class="pill"><span class="name">Usability</span><span class="bar"><i style="width:20%"></i></span><span class="pct">20%</span><span class="desc">Leak-proofness, mouth &amp; cleaning ergonomics.</span></div>
+      <div class="pill"><span class="name">Value</span><span class="bar"><i style="width:15%"></i></span><span class="pct">15%</span><span class="desc">Price-to-performance across the cohort.</span></div>
+      <div class="pill"><span class="name">Design</span><span class="bar"><i style="width:10%"></i></span><span class="pct">10%</span><span class="desc">Weight efficiency, fit &amp; finish.</span></div>
+    </div>
+
+    <p><b style="color:#fff;font-weight:500">Worth Score™ = 0.30·Performance + 0.25·Durability + 0.20·Usability + 0.15·Value + 0.10·Design</b>, rounded to a whole number. Tie-break goes to higher Durability.</p>
+
+    <div class="gates">
+      <h3>Hard gates — credibility guardrails</h3>
+      <ul>
+        <li>• Leaks under normal use → Usability capped at 40, no matter what else.</li>
+        <li>• Fails to reseal after the drop test → Durability capped at 40.</li>
+        <li>• Undocumented materials → Materials sub-score capped at 50.</li>
+        <li>• A badge requires beating the cohort median by ≥5 points. No participation trophies.</li>
+      </ul>
+    </div>
+    <p>Commission never influences the score. Affiliate links and test data are kept visibly separate — the day that changes, the standard is worthless.</p>
+  </div>
+  <footer><div class="wrap">© 2026 WorthOwning Institute™ · Standards for ownership · Curated &amp; filmed by RASMY</div></footer>
+</body>
+</html>

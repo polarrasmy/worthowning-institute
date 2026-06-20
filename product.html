@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>YETI Rambler — Worth Score™ — WorthOwning Institute™</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 60 72'%3E%3Crect x='6' y='24' width='9' height='36'/%3E%3Cpolygon points='25,14 35,9 35,61 30,67 25,61'/%3E%3Crect x='45' y='24' width='9' height='36'/%3E%3C/svg%3E" />
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&family=Fraunces:ital,opsz,wght@0,9..144,500;1,9..144,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+<style>
+  :root{--char:#0b0b0c;--card:#141310;--gold:#c9a44a;--muted:#9a958a;--line:rgba(255,255,255,.12);--sans:'Inter',sans-serif;--serif:'Cinzel',serif;--ed:'Fraunces',Georgia,serif}
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{background:var(--char);color:#e8e4da;font-family:var(--sans);line-height:1.7}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 32px}
+  nav{display:flex;align-items:center;justify-content:space-between;height:72px;border-bottom:1px solid var(--line)}
+  .brand{display:flex;align-items:center;gap:12px}
+  .womark{width:22px;height:27px;flex:none}
+  .brand .vl{width:1px;height:26px;background:rgba(255,255,255,.3)}
+  .bt b{font-family:var(--serif);font-weight:600;font-size:13px;letter-spacing:.12em;display:block;line-height:1.1}
+  .bt span{font-size:7px;letter-spacing:.26em;text-transform:uppercase;color:var(--muted)}
+  .menu{display:flex;gap:22px;font-size:11.5px;letter-spacing:.1em;text-transform:uppercase}
+  .menu a:hover{color:var(--gold)}
+  @media(max-width:760px){.menu{display:none}}
+  .crumb{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);padding:26px 0 0}
+  .top{display:grid;grid-template-columns:1fr 1fr;gap:44px;padding:24px 0 50px;align-items:start}
+  .gal{aspect-ratio:1;border-radius:10px;background:radial-gradient(130% 130% at 38% 22%,#2a2723,#0c0c0d);display:flex;align-items:center;justify-content:center;overflow:hidden}
+  .gal img{width:100%;height:100%;object-fit:contain;padding:14%}
+  .gal .ph{width:46%;height:60%;background:linear-gradient(160deg,#33302a,#101010);border-radius:12px}
+  .badge{display:inline-block;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);border:1px solid var(--gold);padding:5px 12px;border-radius:2px;margin-bottom:16px}
+  h1{font-family:var(--ed);font-weight:500;font-size:clamp(30px,4vw,44px);line-height:1.05;letter-spacing:-.015em;margin-bottom:10px}
+  .price{font-size:20px;color:#fff;font-weight:500;margin:6px 0 4px}
+  .scorebox{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:24px;margin:22px 0}
+  .scorebox .ws{display:flex;align-items:baseline;gap:10px}
+  .scorebox .ws b{font-family:var(--ed);font-size:52px;color:#fff;line-height:1}
+  .scorebox .ws small{color:var(--muted);font-size:16px}
+  .scorebox .ws .tag{margin-left:auto;font-size:11px;color:var(--gold);border:1px solid var(--gold);padding:4px 10px;border-radius:20px}
+  .bar{margin-top:14px}
+  .bar .t{display:flex;justify-content:space-between;font-size:12.5px;color:#c8c3b8;margin-bottom:5px}
+  .bar .track{height:4px;background:rgba(255,255,255,.1);border-radius:3px;overflow:hidden}
+  .bar .fill{height:100%;background:var(--gold)}
+  .buy{display:block;text-align:center;background:var(--gold);color:#161003;font-weight:600;font-size:13px;letter-spacing:.06em;text-transform:uppercase;padding:16px;border-radius:3px;margin-top:18px}
+  .buy:hover{background:#e0bd5b}
+  .honest{font-size:12px;color:var(--muted);margin-top:12px;line-height:1.5}
+  .honest b{color:var(--gold)}
+  section.blk{padding:44px 0;border-top:1px solid var(--line)}
+  .lab{font-size:11px;letter-spacing:.26em;text-transform:uppercase;color:var(--gold);font-weight:600}
+  h2{font-family:var(--ed);font-weight:500;font-size:28px;margin:12px 0 18px;color:#fff}
+  p{font-size:16px;color:#c8c3b8;font-weight:300;margin-bottom:14px;max-width:64ch}
+  .reasons{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:10px}
+  .reason{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:22px}
+  .reason .n{font-family:var(--ed);color:var(--gold);font-size:14px}
+  .reason h4{font-size:15px;font-weight:600;margin:10px 0 6px}
+  .reason p{font-size:13.5px;margin:0}
+  .specs{list-style:none;columns:2;gap:30px}
+  .specs li{padding:9px 0;border-bottom:1px solid var(--line);font-size:14px;color:#c8c3b8;break-inside:avoid}
+  .specs li b{color:#fff;font-weight:500}
+  .faq dt{font-weight:500;color:#fff;margin-top:16px}
+  .faq dd{color:#c8c3b8;font-weight:300;font-size:15px}
+  footer{border-top:1px solid var(--line);padding:40px 0;color:var(--muted);font-size:13px;text-align:center;margin-top:30px}
+  @media(max-width:760px){.top{grid-template-columns:1fr}.reasons{grid-template-columns:1fr}.specs{columns:1}}
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <a href="index.html" class="brand"><svg class="womark" viewBox="0 0 60 72"><rect x="6" y="24" width="9" height="36" fill="#f1efe9"/><polygon points="25,14 35,9 35,61 30,67 25,61" fill="#f1efe9"/><rect x="45" y="24" width="9" height="36" fill="#f1efe9"/></svg><span class="vl"></span><span class="bt"><b>WORTHOWNING</b><span>Institute™</span></span></a>
+      <div class="menu"><a href="index.html">The Test</a><a href="methodology.html">Methodology</a><a href="worth-score.html">Worth Score™</a><a href="about.html">About</a><a href="founder.html">Founder</a></div>
+    </nav>
+
+    <div class="crumb">Collection / Water Bottles / <span style="color:#e8e4da">YETI Rambler</span></div>
+
+    <div class="top">
+      <div class="gal" id="gal"><div class="ph"></div></div>
+      <div>
+        <span class="badge" id="badge">Tested · Proof 01</span>
+        <h1 id="pname">YETI Rambler 26oz</h1>
+        <div class="price" id="price">$40</div>
+        <div class="honest" id="ratingline">Aggregate owner rating: <b id="agg">—</b></div>
+
+        <div class="scorebox">
+          <div class="ws"><b id="score">—</b><small>/ 100 Worth Score™</small><span class="tag" id="verdicttag">Pending</span></div>
+          <div class="bar" data-k="Performance"><div class="t"><span>Performance</span><span class="v">—</span></div><div class="track"><div class="fill" style="width:0"></div></div></div>
+          <div class="bar" data-k="Durability"><div class="t"><span>Durability</span><span class="v">—</span></div><div class="track"><div class="fill" style="width:0"></div></div></div>
+          <div class="bar" data-k="Usability"><div class="t"><span>Usability</span><span class="v">—</span></div><div class="track"><div class="fill" style="width:0"></div></div></div>
+          <div class="bar" data-k="Value"><div class="t"><span>Value</span><span class="v">—</span></div><div class="track"><div class="fill" style="width:0"></div></div></div>
+          <div class="bar" data-k="Design"><div class="t"><span>Design</span><span class="v">—</span></div><div class="track"><div class="fill" style="width:0"></div></div></div>
+        </div>
+
+        <a class="buy" id="buy" href="#" target="_blank" rel="nofollow sponsored noopener">View on Amazon →</a>
+        <div class="honest"><b>Research-based Worth Score™.</b> Synthesised from published expert tests + verified owner reviews. Our own filmed lab Proof (drop / ice / leak) drops this week — scores update live. We may earn a commission; it never changes the score.</div>
+      </div>
+    </div>
+
+    <section class="blk">
+      <span class="lab">Why it scored</span>
+      <h2>The verdict.</h2>
+      <p id="verdict">Verdict populates from the research pass.</p>
+      <div class="reasons" id="reasons">
+        <div class="reason"><div class="n">01</div><h4>—</h4><p>—</p></div>
+        <div class="reason"><div class="n">02</div><h4>—</h4><p>—</p></div>
+        <div class="reason"><div class="n">03</div><h4>—</h4><p>—</p></div>
+      </div>
+    </section>
+
+    <section class="blk">
+      <span class="lab">The details</span>
+      <h2>Key specs.</h2>
+      <ul class="specs" id="specs"><li>Specs populate from the research pass.</li></ul>
+    </section>
+
+    <section class="blk">
+      <span class="lab">How we test</span>
+      <h2>Earned, never sold.</h2>
+      <p>Every score follows our locked <a href="worth-score.html" style="color:var(--gold)">Worth Score™ methodology</a> — Performance 30%, Durability 25%, Usability 20%, Value 15%, Design 10% — across <a href="methodology.html" style="color:var(--gold)">five rigorous stages</a>. Every raw reading is published.</p>
+    </section>
+
+    <section class="blk faq">
+      <span class="lab">FAQ</span>
+      <h2>Common questions.</h2>
+      <dl id="faq">
+        <dt>Is it actually leakproof?</dt><dd>Answered from the leak test + owner reviews.</dd>
+        <dt>How long does it keep drinks cold?</dt><dd>Answered from published thermal results.</dd>
+        <dt>Is it worth the price?</dt><dd>Answered by the Value pillar.</dd>
+      </dl>
+    </section>
+  </div>
+  <footer><div class="wrap">© 2026 WorthOwning Institute™ · Standards for ownership · Curated &amp; filmed by RASMY</div></footer>
+</body>
+</html>
