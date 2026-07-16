@@ -14,7 +14,7 @@
   a{color:inherit;text-decoration:none}
   .wrap{max-width:920px;margin:0 auto;padding:0 32px}
   nav{display:flex;align-items:center;justify-content:space-between;height:72px;border-bottom:1px solid var(--line)}
-  .brand{display:flex;align-items:center;gap:12px}.womark{width:22px;height:27px;flex:none}
+  .brand{display:flex;align-items:center;gap:12px;min-height:44px}.womark{width:22px;height:27px;flex:none}
   .brand .vl{width:1px;height:26px;background:rgba(255,255,255,.3)}
   .bt b{font-family:var(--serif);font-weight:600;font-size:13px;letter-spacing:.12em;display:block;line-height:1.1}
   .bt span{font-size:7px;letter-spacing:.26em;text-transform:uppercase;color:var(--muted)}
@@ -29,6 +29,7 @@
   .tbl th{background:#1c1a16;color:#fff;font-weight:500;font-size:12px}
   .tbl td:first-child,.tbl th:first-child{text-align:left;font-weight:500;color:#cfcabd}
   .tbl .win{color:var(--gold)}
+  @media(max-width:560px){.tbl{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch}.tbl tbody{display:table;min-width:560px;width:100%}}
   .verd{display:grid;grid-template-columns:1fr;gap:16px;margin-top:30px}
   .vc{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:22px 24px}
   .vc .h{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
