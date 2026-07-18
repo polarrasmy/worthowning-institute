@@ -10,6 +10,7 @@ from urllib.parse import unquote, urlsplit
 
 
 ROOT = Path(__file__).resolve().parents[1]
+EVIDENCE_TEMPLATE = ROOT / "docs" / "EVIDENCE_APPENDIX_TEMPLATE.md"
 BANNED_CLAIMS = {
     r"\b91\.6\b": "unpublished YETI score",
     r"\b89\.2\b": "unpublished Owala score",
@@ -56,6 +57,26 @@ def main() -> int:
     errors: list[str] = []
     pages = sorted(ROOT.glob("*.html"))
     parsed: dict[Path, PageParser] = {}
+
+    if not EVIDENCE_TEMPLATE.is_file():
+        errors.append("missing docs/EVIDENCE_APPENDIX_TEMPLATE.md")
+    else:
+        template = EVIDENCE_TEMPLATE.read_text(encoding="utf-8")
+        required_sections = (
+            "## Cohort and acquisition provenance",
+            "## Commercial and editorial disclosure",
+            "## Environment and instruments",
+            "## Locked procedures",
+            "## Raw measurements",
+            "## Deviations and excluded readings",
+            "## Score calculation",
+            "## Limitations",
+            "## Media and source ledger",
+            "## Verification and publication gate",
+        )
+        for section in required_sections:
+            if section not in template:
+                errors.append(f"evidence template missing section: {section}")
 
     for page in pages:
         source = page.read_text(encoding="utf-8")
