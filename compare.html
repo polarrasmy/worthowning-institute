@@ -24,6 +24,8 @@
   h1{font-family:var(--ed);font-weight:500;font-size:clamp(32px,4.6vw,52px);line-height:1.05;letter-spacing:-.02em;margin:16px 0 18px}
   p{font-size:16px;color:#c8c3b8;font-weight:300;margin-bottom:16px;max-width:64ch}
   .hero{padding:80px 0 26px}
+  .table-scroll{max-width:100%;overflow-x:auto;border-radius:8px}
+  .table-scroll:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
   .tbl{width:100%;border-collapse:collapse;margin:28px 0;font-size:14px;background:var(--card);border:1px solid var(--line);border-radius:8px;overflow:hidden}
   .tbl th,.tbl td{padding:13px 14px;text-align:center;border-bottom:1px solid var(--line)}
   .tbl th{background:#1c1a16;color:#fff;font-weight:500;font-size:12px}
@@ -36,7 +38,7 @@
   .vc .sc{color:var(--gold);font-family:var(--ed);font-size:18px}
   .vc .pr{margin-left:auto;color:#cfcabd}
   .vc p{font-size:14.5px;margin:10px 0 14px}
-  .vc a{font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;border:1px solid var(--gold);color:var(--gold);padding:9px 16px;border-radius:2px;display:inline-block}
+  .vc a{min-height:44px;box-sizing:border-box;font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;border:1px solid var(--gold);color:var(--gold);padding:9px 16px;border-radius:2px;display:inline-flex;align-items:center}
   .vc a:hover{background:var(--gold);color:#161003}
   .note{font-size:12.5px;color:var(--muted);margin-top:8px}
   footer{border-top:1px solid var(--line);padding:38px 0;color:var(--muted);font-size:13px;text-align:center;margin-top:40px}
@@ -55,6 +57,7 @@
       <p>We scored the three most-bought insulated bottles across the five Worth Score™ pillars. Below: the numbers, the winner, and who each one is actually for.</p>
     </div>
 
+    <div class="table-scroll" role="region" aria-label="Water bottle score comparison" tabindex="0">
     <table class="tbl">
       <tr><th>Pillar</th><th class="win">YETI Rambler</th><th>Owala FreeSip</th><th>ThermoFlask</th></tr>
       <tr><td>Performance (thermal)</td><td class="win">96</td><td>88</td><td>90</td></tr>
@@ -65,26 +68,27 @@
       <tr style="background:rgba(201,164,74,.10)"><td><b>Worth Score™</b></td><td class="win"><b>91.6</b></td><td><b>89.2</b></td><td><b>86.9</b></td></tr>
       <tr><td>Price</td><td>$40</td><td>$30</td><td>$20</td></tr>
     </table>
+    </div>
     <p class="note">Research-based scores — synthesised from published expert tests + verified owner reviews. Our own filmed lab Proof (drop · ice · leak) drops this week and locks every number. See <a href="worth-score.html" style="color:var(--gold)">how the Worth Score™ works</a>.</p>
 
     <div class="verd">
       <div class="vc">
         <div class="h"><h3>YETI Rambler</h3><span class="sc">91.6 · Winner</span><span class="pr">$40</span></div>
         <p>The one to buy if you want it to outlive everything else you own. Unbeatable durability and thermal retention; the trade-off is weight and price. Best for travellers, job sites, and buy-it-for-life people.</p>
-        <a href="https://www.amazon.com/s?k=YETI+Rambler+26oz&tag=YOURTAG-20" target="_blank" rel="nofollow sponsored noopener">Check price on Amazon →</a>
+        <a href="https://www.amazon.com/s?k=YETI+Rambler+26oz" target="_blank" rel="nofollow noopener">Check price on Amazon →</a>
       </div>
       <div class="vc">
         <div class="h"><h3>Owala FreeSip</h3><span class="sc">89.2 · Best daily</span><span class="pr">$30</span></div>
         <p>The most pleasant to actually drink from every day — the FreeSip spout (sip or swig) and lock-button lid are why it went viral. Slightly fiddlier to clean. Best for desk, gym, and everyday carry.</p>
-        <a href="https://www.amazon.com/s?k=Owala+FreeSip+32oz&tag=YOURTAG-20" target="_blank" rel="nofollow sponsored noopener">Check price on Amazon →</a>
+        <a href="https://www.amazon.com/s?k=Owala+FreeSip+32oz" target="_blank" rel="nofollow noopener">Check price on Amazon →</a>
       </div>
       <div class="vc">
         <div class="h"><h3>ThermoFlask</h3><span class="sc">86.9 · Best value</span><span class="pr">$20</span></div>
         <p>Near-premium insulation for roughly half the price, usually shipped with two lids. The finish and lid feel a step below the big names. Best for anyone who wants 90% of YETI for 50% of the money.</p>
-        <a href="https://www.amazon.com/s?k=ThermoFlask+water+bottle&tag=YOURTAG-20" target="_blank" rel="nofollow sponsored noopener">Check price on Amazon →</a>
+        <a href="https://www.amazon.com/s?k=ThermoFlask+water+bottle" target="_blank" rel="nofollow noopener">Check price on Amazon →</a>
       </div>
     </div>
-    <p class="note" style="margin-top:18px">WorthOwning is reader-supported — we may earn a commission on these links at no cost to you. It never changes the scores.</p>
+    <p class="note" style="margin-top:18px">These buttons currently open untagged Amazon search results; no affiliate identifier is configured on the links.</p>
   </div>
   <footer><div class="wrap">© 2026 WorthOwning Institute™ · Standards for ownership · Curated &amp; filmed by RASMY</div></footer>
 </body>
